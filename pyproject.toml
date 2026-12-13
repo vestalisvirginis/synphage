@@ -18,18 +18,18 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "dagster == 1.12.21",
-    "dagster-webserver == 1.12.22",
+    "dagster == 1.13.0",
+    "dagster-webserver == 1.13.0",
     "biopython == 1.87",
     "reportlab == 4.4.10",
     "rlPyCairo == 0.4.0",
     "cuallee == 0.15.4",
     "pandas == 3.0.2",
-    "duckdb == 1.5.1",
+    "duckdb == 1.5.2",
     "polars == 1.39.3",
     "pyarrow == 23.0.1",
     "requests == 2.33.1",
-    "pycairo == 1.27.0",
+    "pycairo == 1.29.0",
     "svgutils == 0.3.4",
     "cairosvg == 2.9.0",
 ]
