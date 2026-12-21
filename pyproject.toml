@@ -18,7 +18,7 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "dagster == 1.13.1",
+    "dagster == 1.13.34",
     "dagster-webserver == 1.13.33",
     "biopython == 1.87",
     "reportlab == 4.4.10",
