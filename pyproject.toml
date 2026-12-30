@@ -27,7 +27,7 @@ dependencies = [
     "pandas == 3.0.2",
     "duckdb == 1.5.2",
     "polars == 1.40.0",
-    "pyarrow == 23.0.1",
+    "pyarrow == 26.0.1",
     "requests == 2.33.1",
     "pycairo == 1.29.0",
     "svgutils == 0.3.4",
